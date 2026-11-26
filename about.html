@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Ether Polytope Grader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#151517;--panel:#1e1e21;--line:#33333a;--ink:#e2e2e6;--muted:#a3a3ab;--hot:#ff6a55;--r:#ff5a4e;--g:#3ddc84;--b:#4c8dff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "Open Sans",system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:28px max(4vw,16px) 48px}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px}
+nav a{text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+nav a.go{background:var(--hot);border-color:var(--hot);color:#160604}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.lead{font-size:18px;color:#cfcfd5;max-width:62ch;margin:0 0 24px}
+.link{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:32px}
+.link span{color:var(--muted);font-size:14px}
+.link a{font-weight:700;overflow-wrap:anywhere}
+h2{font-size:22px;margin:32px 0 10px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p,.card ul{margin:0;color:#cfcfd5;font-size:15px}
+.card ul{padding-left:1.1em}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+kbd{font:600 13px "Open Sans",sans-serif;background:#0b0b0d;border:1px solid var(--line);border-radius:4px;padding:1px 7px;white-space:nowrap}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="go" href="index.html">Open the grader</a><a href="https://github.com/tonyparker1964/Ether-Polytope-Grader">Source on GitHub</a></nav>
+
+  <h1>About Ether Polytope Grader</h1>
+  <p class="lead">An animation studio for higher-dimensional geometry. It spins the regular shapes from 2D up to 19D, projects them down to your screen, and lets you color-grade the result with DaVinci Resolve–style Primaries bars. Part of the Ether brand.</p>
+
+  <div class="link"><span>Live web link</span><a href="https://tonyparker1964.github.io/Ether-Polytope-Grader/">tonyparker1964.github.io/Ether-Polytope-Grader</a></div>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Shapes from 2D to 19D</h3><p>Polygons and stars, the five Platonic solids and their compounds, all six regular 4D shapes (up to the 120-cell), E8 in 8D, and the simplex, hypercube and cross-polytope families in every higher dimension.</p></div>
+    <div class="card"><h3>Rotation control</h3><p>A master speed plus one slider for each plane the shape turns in. Drag the shape to turn it by hand, choose which hidden axis the drag turns into, Shift-drag to twist, scroll to zoom.</p></div>
+    <div class="card"><h3>Infinity dive</h3><p>An endless flight into the center: smaller copies keep growing out of the middle and past you. Set its speed, how tightly the copies nest, the spiral twist and the color step per level.</p></div>
+    <div class="card"><h3>Resolve-style grading</h3><p>Lift, Gamma, Gain and Offset bars for Y, <span style="color:var(--r)">R</span>, <span style="color:var(--g)">G</span> and <span style="color:var(--b)">B</span>, plus Contrast, Pivot, Saturation, Hue, Temp, Tint and Lum Mix, with six preset looks.</p></div>
+  </div>
+
+  <h2>Shapes by dimension</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Dimension</th><th>Shapes</th></tr></thead>
+    <tbody>
+      <tr><td>2D</td><td>Triangle, square, pentagon, hexagon, octagon, pentagram, hexagram</td></tr>
+      <tr><td>3D</td><td>Tetrahedron, cube, octahedron, dodecahedron, icosahedron, star tetrahedron, five cubes</td></tr>
+      <tr><td>4D</td><td>5-cell, tesseract, 16-cell, 24-cell, 600-cell, 120-cell, star simplex</td></tr>
+      <tr><td>5D to 13D</td><td>Simplex, hypercube, cross-polytope (orthoplex), star simplex; E8 (4₂₁) in 8D</td></tr>
+      <tr><td>14D to 19D</td><td>Simplex, cross-polytope, star simplex. Hypercubes stop at 13D: a 14-cube already has 114,688 edges.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Controls</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Action</th><th>How</th></tr></thead>
+    <tbody>
+      <tr><td>Turn the shape</td><td>Drag in the viewer</td></tr>
+      <tr><td>Twist flat on screen</td><td><kbd>Shift</kbd> + drag</td></tr>
+      <tr><td>Zoom</td><td>Scroll over the viewer</td></tr>
+      <tr><td>Pause or play the spin</td><td><kbd>Space</kbd></td></tr>
+      <tr><td>Infinity dive on or off</td><td><kbd>I</kbd></td></tr>
+      <tr><td>Bypass the grade</td><td><kbd>Shift</kbd> + <kbd>D</kbd>, as in Resolve</td></tr>
+      <tr><td>Move a grading bar</td><td>Drag up or down (<kbd>Shift</kbd> for fine), or arrow keys</td></tr>
+      <tr><td>Reset any slider or bar</td><td>Double-click it</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>How it works</h2>
+  <p>Each shape is built from its exact coordinates, for example the golden-ratio corners of the 600-cell, or the 120-cell made from the centers of the 600-cell's cells. It is rotated in every plane of its own space, then projected one dimension at a time down to 3D and onto the screen. The picture is drawn with the Canvas API and graded on the GPU by a WebGL shader. It is one self-contained HTML file with no build step, and your settings are kept in your browser.</p>
+
+  <footer>Ether Polytope Grader · made for Ether · <a href="https://github.com/tonyparker1964/Ether-Polytope-Grader">github.com/tonyparker1964/Ether-Polytope-Grader</a></footer>
+</div>
+</body>
+</html>
